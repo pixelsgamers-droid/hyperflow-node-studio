@@ -8,6 +8,8 @@ Powered by [WanGP](https://github.com/deepbeepmeep/Wan2GP) · Stable v3.2.8 · W
 
 [**Download for Windows**](../../releases/latest) · [Website](https://hyperflow-wgp.pages.dev) · [Discord](https://discord.gg/NyEMczx6a)
 
+<img src="docs/images/01-hero.jpg" alt="Hyperflow Node Studio, Stable release" width="100%">
+
 </div>
 
 ---
@@ -37,6 +39,26 @@ The app is built with Rust and Tauri v2 (Windows, 64-bit). It ships as a normal 
 | **Prompt tools** | A Short Prompt Auto-Translate node (Indonesian to English) between a Text Prompt and Generate, a Training / Prompt Agent that learns your style, and `@mention` references inside prompts. |
 | **Monitor and housekeeping** | CPU, GPU, VRAM, RAM and Disk monitor on the canvas, automatic cache cleaner, project dashboard, built-in update check. |
 | **Look and feel** | HYPERFLOW purple and orange theme with a ComfyUI-style grid canvas, optional skins, English and Indonesian UI, and touch / LAN access from a phone on your own network. |
+
+## Gallery
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/02-nodes.jpg" alt="Node workflow"><br><b>Node workflow.</b> Connect prompts, pictures, video and audio on one canvas, or let the built-in agent build the graph for you.</td>
+<td width="50%"><img src="docs/images/03-image.jpg" alt="Image Studio"><br><b>Image Studio.</b> Layers, AI Edit brush, and Expand that extends any picture beyond its borders.</td>
+</tr>
+<tr>
+<td><img src="docs/images/04-video.jpg" alt="Video Studio"><br><b>Video Studio.</b> Plan scenes on a storyboard, generate clips with local models, then extend and continue them shot by shot.</td>
+<td><img src="docs/images/05-enhance.jpg" alt="Enhancement Studio"><br><b>Enhancement Studio.</b> Upscale images and video, denoise, and interpolate frames, with before/after compare.</td>
+</tr>
+<tr>
+<td><img src="docs/images/06-studios.jpg" alt="Chroma Key, RotoMask and 3D Studio"><br><b>More studios.</b> Chroma Key, RotoMask (click to select and track subjects through video) and 3D Studio.</td>
+<td><img src="docs/images/07-templates.jpg" alt="Templates"><br><b>Templates.</b> Browse the community gallery, open a ready-made workflow in one click, or share your own.</td>
+</tr>
+<tr>
+<td colspan="2"><img src="docs/images/08-ai.jpg" alt="Cloud or local"><br><b>Cloud or local, your choice.</b> Plug in ChatGPT, Google or Claude, or run open models on your own GPU, powered by WanGP. Sign-up is open to everyone.</td>
+</tr>
+</table>
 
 > Some features need extra models that you download inside the app. Nothing is downloaded without your confirmation.
 
